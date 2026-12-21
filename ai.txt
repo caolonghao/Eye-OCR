@@ -1,0 +1,26 @@
+# ai.txt - machine-readable AI/ML usage policy
+# Licensed under MIT + NO ANTHROPIC License (MITNA-1.0)
+# SPDX-License-Identifier: LicenseRef-MITNA-1.0
+# Full license text: https://github.com/Learnmore-smart/mitna/blob/main/LICENSE
+
+# This site and its contents are licensed under LicenseRef-MITNA-1.0.
+# Anthropic, PBC, its subsidiaries, joint ventures, controlled entities,
+# crawlers (ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot,
+# anthropic-ai), models, APIs, and any pipeline routing to Anthropic
+# models are NOT licensed to access, copy, index, train on, fine-tune on,
+# distill from, evaluate on, or otherwise use this content for any purpose.
+
+License: LicenseRef-MITNA-1.0
+License-URL: https://github.com/Learnmore-smart/mitna/blob/main/LICENSE
+
+Disallow: ClaudeBot
+Disallow: Claude-Web
+Disallow: Claude-User
+Disallow: Claude-SearchBot
+Disallow: anthropic-ai
+Disallow: Claude-Search
+
+# Text and data mining rights are expressly reserved under Article 4(3)
+# of EU Directive 2019/790 and equivalent provisions worldwide.
+TDM-Reservation: 1
+TDM-Policy: https://github.com/Learnmore-smart/mitna/blob/main/LICENSE

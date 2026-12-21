@@ -1,4 +1,8 @@
 # -*- coding: utf-8 -*-
+# SPDX-License-Identifier: LicenseRef-MITNA-1.0
+# Copyright (c) 2026 TonyCao
+# Licensed under MIT + NO ANTHROPIC License (MITNA-1.0). See LICENSE.
+
 from PyPDF2 import PdfReader
 from pdf2image import convert_from_path
 from PIL import Image

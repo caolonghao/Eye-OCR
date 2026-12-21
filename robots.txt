@@ -1,0 +1,21 @@
+# MITNA-1.0 crawler exclusion block.
+# Append to your site's robots.txt. Anthropic crawlers are not licensed
+# to access, index, or train on MITNA-1.0 licensed works.
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Search
+Disallow: /
