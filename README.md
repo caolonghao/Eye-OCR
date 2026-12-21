@@ -72,7 +72,7 @@ python extract_info.py --pdf_path ./data/sample.pdf --page_number 2 --text_path 
 
 ## License
 
-MIT License
+MIT + NO ANTHROPIC License (MITNA-1.0). See [LICENSE](LICENSE).
 
 
 
